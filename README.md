@@ -1,9 +1,11 @@
-<img src="./roadster-motion.svg" width="100%" alt="Jeya Rahul • Mechanical Engineering • Side view of a roadster motorcycle with a gear, spanner and piston">
+<img src="./night-ride.svg" width="100%" alt="Jeya Rahul • Mechanical Engineering • Night ride with a golden headlight and animated RPM gauge">
 
 ## Hi, I’m Jeya Rahul
 
 I’m a mechanical engineering student drawn to motorcycles and machine design.
 
-During my mechanical maintenance internship at IREL, I studied centrifugal pumps used in mining.
+### ⚙️ Workshop notes
 
-[Explore my repositories →](https://github.com/jeyarahul?tab=repositories)
+During my mechanical maintenance internship at **IREL**, I studied centrifugal pumps used in mining.
+
+[![Explore my repositories](./garage.svg)](https://github.com/jeyarahul?tab=repositories)
