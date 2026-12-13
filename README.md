@@ -1,4 +1,4 @@
-<img src="./roadster.svg" width="100%" alt="Jeya Rahul • Mechanical Engineering • Side view of a roadster motorcycle with a gear, spanner and piston">
+<img src="./roadster-motion.svg" width="100%" alt="Jeya Rahul • Mechanical Engineering • Side view of a roadster motorcycle with a gear, spanner and piston">
 
 ## Hi, I’m Jeya Rahul
 
