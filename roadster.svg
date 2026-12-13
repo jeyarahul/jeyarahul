@@ -1,5 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
 <title>Jeya Rahul | Mechanical Engineering</title>
+<style>
+@keyframes spin {to {transform:rotate(360deg)}}
+@keyframes travel {to {stroke-dashoffset:160}}
+@keyframes stroke {50% {transform:translateY(6px)}}
+@keyframes sweep {50% {transform:rotate(-24deg)}}
+@keyframes stream {0% {opacity:0;transform:translateX(24px)} 25%,65% {opacity:1} 100% {opacity:0;transform:translateX(-42px)}}
+@media (prefers-reduced-motion:no-preference) {
+.wheel {animation:spin 6s linear infinite}
+.gear {animation:spin 7s linear infinite}
+.spanner {animation:sweep 3s ease-in-out infinite}
+.piston {animation:stroke 1.2s ease-in-out infinite}
+.crank {animation:spin 1.8s linear infinite}
+.drive {animation:spin 1.35s linear infinite reverse}
+.track {animation:travel 1.58s linear infinite}
+.wind {animation:stream 1.6s linear infinite both}
+}
+</style>
 <rect width="1200" height="460" fill="white" stroke="none"/>
 <path stroke-width="2" d="M20 20H1180V440H20Z M20 74H1180 M20 380H1180 M470 380V440 M975 380V440"/>
 
@@ -11,7 +28,7 @@
 <text x="48" y="418" fill="#111" stroke="none" font-family="monospace" font-size="21" font-weight="400" letter-spacing="1">@jeyarahul</text>
 <text x="495" y="417" fill="#111" stroke="none" font-family="monospace" font-size="18" font-weight="400" letter-spacing="1">01    ROADSTER   /   SIDE VIEW</text>
 <text x="1000" y="417" fill="#111" stroke="none" font-family="monospace" font-size="18" font-weight="400" letter-spacing="1">SCALE   NTS</text>
-<g transform="translate(275 409) rotate(42)">
+<g transform="translate(275 409) rotate(42)"><g class="gear">
 <path transform="rotate(0)" fill="#111" d="M-4 -13L-3 -21H3L4 -13Z"/>
 <path transform="rotate(30)" fill="#111" d="M-4 -13L-3 -21H3L4 -13Z"/>
 <path transform="rotate(60)" fill="#111" d="M-4 -13L-3 -21H3L4 -13Z"/>
@@ -26,19 +43,21 @@
 <path transform="rotate(330)" fill="#111" d="M-4 -13L-3 -21H3L4 -13Z"/>
 <circle cx="0" cy="0" r="16" stroke-width="1" fill="#111"/>
 <circle cx="0" cy="0" r="7" stroke-width="1" fill="white"/>
-</g>
-<g transform="translate(345 409) rotate(42)">
+</g></g>
+<g transform="translate(345 409) rotate(42)"><g class="spanner">
 <path d="M-6 -20V-10L0 -7L6 -10V-20A11 11 0 0 1 4 0V15A7 7 0 1 1 -4 15V0A11 11 0 0 1 -6 -20Z" stroke-width="1" fill="#111"/>
 <circle cx="0" cy="19" r="3" stroke-width="1" fill="white"/>
-</g>
-<g transform="translate(415 409) rotate(42)">
+</g></g>
+<g transform="translate(415 409) rotate(42)"><g class="piston">
 <path d="M-14 -20H14V0H5L3 12A7 7 0 1 1 -3 12L-5 0H-14Z" stroke-width="1" fill="#111"/>
 <circle cx="0" cy="17" r="3" stroke-width="1" fill="white"/>
 <path stroke="white" stroke-width="2" d="M-14 -15H14M-14 -10H14"/>
-</g>
+</g></g>
 <g transform="translate(508 68) scale(.88)">
+<path class="track" d="M12 324H700" stroke-width="2" stroke-dasharray="38 16 8 14 61 23"/>
+<path class="wind" style="animation-delay:-0s" d="M-44 124h74" stroke-width="3"/><path class="wind" style="animation-delay:-0.25s" d="M-2 107h49" stroke-width="2"/><path class="wind" style="animation-delay:-1.1s" d="M-70 173h63" stroke-width="2"/><path class="wind" style="animation-delay:-0.5s" d="M-50 203h54" stroke-width="4"/><path class="wind" style="animation-delay:-0.9s" d="M-26 266h34" stroke-width="2"/><path class="wind" style="animation-delay:-0.6s" d="M50 59h92" stroke-width="2"/><path class="wind" style="animation-delay:-1.3s" d="M160 42h42" stroke-width="2"/>
 <path d="M12 317H700M130 320V346M575 320V346M130 338H575M137 334L130 338L137 342M568 334L575 338L568 342" stroke-width="1" fill="none"/>
-<g transform="translate(130 220)">
+<g transform="translate(130 220)"><g class="wheel">
 <circle cx="0" cy="0" r="85" stroke-width="23" fill="none"/>
 <circle cx="0" cy="0" r="71" stroke-width="2" fill="none"/>
 <circle cx="0" cy="0" r="65" stroke-width="5" fill="none"/>
@@ -70,8 +89,8 @@
 <g transform="rotate(345)"><path d="M0 -64L-13 -6M0 -64L13 -6" stroke-width="1.2"/><circle cy="-35" r="2" fill="#111"/><path stroke="white" d="M-6 -97L2 -90"/></g>
 <circle cx="0" cy="0" r="15" stroke-width="4" fill="white"/>
 <circle cx="0" cy="0" r="7" stroke-width="2" fill="#111"/>
-</g>
-<g transform="translate(575 220)">
+</g><path d="M0 -80A80 80 0 0 1 53 -60M0 80A80 80 0 0 1 -53 60" stroke="white" stroke-width="3"/></g>
+<g transform="translate(575 220)"><g class="wheel">
 <circle cx="0" cy="0" r="85" stroke-width="23" fill="none"/>
 <circle cx="0" cy="0" r="71" stroke-width="2" fill="none"/>
 <circle cx="0" cy="0" r="65" stroke-width="5" fill="none"/>
@@ -103,7 +122,7 @@
 <g transform="rotate(345)"><path d="M0 -64L-13 -6M0 -64L13 -6" stroke-width="1.2"/><circle cy="-35" r="2" fill="#111"/><path stroke="white" d="M-6 -97L2 -90"/></g>
 <circle cx="0" cy="0" r="15" stroke-width="4" fill="white"/>
 <circle cx="0" cy="0" r="7" stroke-width="2" fill="#111"/>
-</g>
+</g><path d="M0 -80A80 80 0 0 1 53 -60M0 80A80 80 0 0 1 -53 60" stroke="white" stroke-width="3"/></g>
 <path d="M41 161Q102 78 216 131L275 227L356 226L455 101L240 140L130 220L276 230" stroke-width="11" fill="none"/>
 <path d="M481 156Q553 63 657 137L646 137Q561 87 487 166Z" stroke-width="3" fill="white"/>
 <path d="M129 220L207 107" stroke-width="14" fill="none"/>
@@ -161,9 +180,9 @@
 <path d="M103 237L249 259" stroke-width="2" fill="white"/>
 <circle cx="387" cy="228" r="32" stroke-width="5" fill="white"/>
 <circle cx="387" cy="228" r="23" stroke-width="2" fill="none"/>
-<circle cx="387" cy="228" r="8" stroke-width="3" fill="none"/>
+<circle cx="387" cy="228" r="8" stroke-width="3" fill="none"/><g transform="translate(387 228)"><g class="drive"><circle transform="rotate(0)" cx="16" r="4" fill="#111"/><circle transform="rotate(90)" cx="16" r="4" fill="#111"/><circle transform="rotate(180)" cx="16" r="4" fill="#111"/><circle transform="rotate(270)" cx="16" r="4" fill="#111"/></g></g>
 <circle cx="330" cy="225" r="41" stroke-width="5" fill="white"/>
 <circle cx="330" cy="225" r="32" stroke-width="2" fill="none"/>
-<circle cx="330" cy="225" r="8" stroke-width="3" fill="none"/>
+<circle cx="330" cy="225" r="8" stroke-width="3" fill="none"/><g transform="translate(330 225)"><g class="crank"><circle transform="rotate(0)" cx="23" r="6" fill="#111"/><circle transform="rotate(90)" cx="23" r="6" fill="#111"/><circle transform="rotate(180)" cx="23" r="6" fill="#111"/><circle transform="rotate(270)" cx="23" r="6" fill="#111"/></g></g>
 <path d="M284 236L258 216H239" stroke-width="5" fill="none"/>
 </g></svg>
